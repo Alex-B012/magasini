@@ -6,7 +6,7 @@ import {
 } from "./image_data";
 
 export const profileData = {
-  name: "MagasiniRRRR",
+  name: "Magasini",
   logo: logo,
   contacts: {
     phone: "+1 (123) 456-7890",
